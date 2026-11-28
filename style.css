@@ -504,16 +504,15 @@ ul,ol{list-style:none}
 .cs-switch a{padding:8px 16px;border:1px solid var(--border);border-radius:999px;color:rgba(255,255,255,.7);font-size:12px;font-weight:500;transition:.2s}
 .cs-switch a:hover{color:#fff;border-color:var(--blue-light)}
 .cs-switch a.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.cs-todo{margin-top:16px;padding:10px 14px;border:1px dashed #fbbf24;border-radius:8px;background:rgba(251,191,36,.08);color:#fde68a;font-size:12px;line-height:1.6}
-.cs-todo b{margin-right:6px;font-size:11px;letter-spacing:.06em}
-.cs-todo code{font-size:11px}
 
-/* tabs for the NCC and Inventory case studies */
-#a1:checked~.cs-layout #ap1,#a2:checked~.cs-layout #ap2,#a3:checked~.cs-layout #ap3,#a4:checked~.cs-layout #ap4{display:block}
-#a1:checked~.cs-layout label[for=a1],#a2:checked~.cs-layout label[for=a2],#a3:checked~.cs-layout label[for=a3],#a4:checked~.cs-layout label[for=a4]{background:var(--blue);color:#fff}
-#a1:checked~.cs-layout label[for=a1] .n,#a2:checked~.cs-layout label[for=a2] .n,#a3:checked~.cs-layout label[for=a3] .n,#a4:checked~.cs-layout label[for=a4] .n{color:#fff}
-#a1:focus-visible~.cs-layout label[for=a1],#a2:focus-visible~.cs-layout label[for=a2],#a3:focus-visible~.cs-layout label[for=a3],#a4:focus-visible~.cs-layout label[for=a4]{outline:2px solid var(--blue-light);outline-offset:3px}
-#b1:checked~.cs-layout #bp1,#b2:checked~.cs-layout #bp2,#b3:checked~.cs-layout #bp3,#b4:checked~.cs-layout #bp4{display:block}
-#b1:checked~.cs-layout label[for=b1],#b2:checked~.cs-layout label[for=b2],#b3:checked~.cs-layout label[for=b3],#b4:checked~.cs-layout label[for=b4]{background:var(--blue);color:#fff}
-#b1:checked~.cs-layout label[for=b1] .n,#b2:checked~.cs-layout label[for=b2] .n,#b3:checked~.cs-layout label[for=b3] .n,#b4:checked~.cs-layout label[for=b4] .n{color:#fff}
-#b1:focus-visible~.cs-layout label[for=b1],#b2:focus-visible~.cs-layout label[for=b2],#b3:focus-visible~.cs-layout label[for=b3],#b4:focus-visible~.cs-layout label[for=b4]{outline:2px solid var(--blue-light);outline-offset:3px}
+/* tabs for the NCC and Thre3tory case studies */
+#a1:checked~.cs-layout #ap1,#a2:checked~.cs-layout #ap2,#a3:checked~.cs-layout #ap3,#a4:checked~.cs-layout #ap4,#a5:checked~.cs-layout #ap5{display:block}
+#a1:checked~.cs-layout label[for=a1],#a2:checked~.cs-layout label[for=a2],#a3:checked~.cs-layout label[for=a3],#a4:checked~.cs-layout label[for=a4],#a5:checked~.cs-layout label[for=a5]{background:var(--blue);color:#fff}
+#a1:checked~.cs-layout label[for=a1] .n,#a2:checked~.cs-layout label[for=a2] .n,#a3:checked~.cs-layout label[for=a3] .n,#a4:checked~.cs-layout label[for=a4] .n,#a5:checked~.cs-layout label[for=a5] .n{color:#fff}
+#a1:focus-visible~.cs-layout label[for=a1],#a2:focus-visible~.cs-layout label[for=a2],#a3:focus-visible~.cs-layout label[for=a3],#a4:focus-visible~.cs-layout label[for=a4],#a5:focus-visible~.cs-layout label[for=a5]{outline:2px solid var(--blue-light);outline-offset:3px}
+#b1:checked~.cs-layout #bp1,#b2:checked~.cs-layout #bp2,#b3:checked~.cs-layout #bp3,#b4:checked~.cs-layout #bp4,#b5:checked~.cs-layout #bp5{display:block}
+#b1:checked~.cs-layout label[for=b1],#b2:checked~.cs-layout label[for=b2],#b3:checked~.cs-layout label[for=b3],#b4:checked~.cs-layout label[for=b4],#b5:checked~.cs-layout label[for=b5]{background:var(--blue);color:#fff}
+#b1:checked~.cs-layout label[for=b1] .n,#b2:checked~.cs-layout label[for=b2] .n,#b3:checked~.cs-layout label[for=b3] .n,#b4:checked~.cs-layout label[for=b4] .n,#b5:checked~.cs-layout label[for=b5] .n{color:#fff}
+#b1:focus-visible~.cs-layout label[for=b1],#b2:focus-visible~.cs-layout label[for=b2],#b3:focus-visible~.cs-layout label[for=b3],#b4:focus-visible~.cs-layout label[for=b4],#b5:focus-visible~.cs-layout label[for=b5]{outline:2px solid var(--blue-light);outline-offset:3px}
+.cs-phones{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px}
+.cs-phones img{height:340px;width:auto;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.4)}
