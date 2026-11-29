@@ -130,12 +130,15 @@ ul,ol{list-style:none}
 /* ===== EXPERIENCE ===== */
 .timeline{position:relative;margin-top:40px;padding-left:36px}
 .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:#bfdbfe}
-.timeline li{position:relative;padding-bottom:36px}
-.timeline li::before{content:"";position:absolute;left:-32px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #dbeafe}
+.timeline>li{position:relative;padding-bottom:34px}
+.timeline>li::before{content:"";position:absolute;left:-32px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #dbeafe}
 .timeline h3{font-size:15px}
 .timeline h3 span{font-weight:400;color:var(--ink-muted)}
 .timeline small{display:block;margin:4px 0 10px;color:var(--ink-muted);font-size:12px}
-.timeline ul{list-style:disc;padding-left:18px;color:#475569;font-size:13px;line-height:1.8}
+.timeline ul{list-style:disc;padding-left:18px;color:#475569;font-size:13px;line-height:1.65}
+.timeline ul li{padding:0 0 3px}
+.timeline h3 em{font-style:normal;font-weight:500;color:var(--ink-muted);font-size:13px}
+.timeline h4{margin:12px 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
 
 /* ===== CONTACT ===== */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
@@ -278,7 +281,7 @@ ul,ol{list-style:none}
 
 /* Section lain: muncul saat di-scroll (hanya di browser yang mendukung; selain itu langsung tampil) */
 @supports (animation-timeline:view()){
-  .about-grid,.fact,.stack-card,.core-panel,.project,.cs-layout,.timeline li,.contact-grid>*,.footer-inner>div:first-child{
+  .about-grid,.fact,.stack-card,.core-panel,.project,.cs-layout,.timeline>li,.contact-grid>*,.footer-inner>div:first-child{
     animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
   .timeline::before{transform-origin:top;animation:grow-y linear both;animation-timeline:view();animation-range:entry 20% cover 55%}
 }
@@ -420,7 +423,7 @@ ul,ol{list-style:none}
 /* ===== EXPERIENCE: ikon bulat ===== */
 .timeline{padding-left:56px}
 .timeline::before{left:16px;top:18px}
-.timeline li::before{display:none}
+.timeline>li::before{display:none}
 .tl-ico{position:absolute;left:-56px;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#dbeafe;color:var(--blue);box-shadow:0 0 0 4px var(--paper-alt)}
 .tl-ico.main{background:var(--blue);color:#fff}
 .tl-ico svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -441,11 +444,11 @@ ul,ol{list-style:none}
   .navbar{animation:nav-bg linear both;animation-timeline:scroll(root block);animation-range:0px 140px}
 }
 @supports (timeline-scope:--a) and (animation-timeline:view()){
-  body{timeline-scope:--s-home,--s-about,--s-skills,--s-projects,--s-experience,--s-contact}
+  body{timeline-scope:--s-home,--s-about,--s-skills,--s-projects,--s-experience,--s-training,--s-contact}
   #home{view-timeline:--s-home}#about{view-timeline:--s-about}#skills{view-timeline:--s-skills}
-  #projects{view-timeline:--s-projects}#experience{view-timeline:--s-experience}#contact{view-timeline:--s-contact}
+  #projects{view-timeline:--s-projects}#experience{view-timeline:--s-experience}#training{view-timeline:--s-training}#contact{view-timeline:--s-contact}
   .nav-links a[href="#home"]{--tl:--s-home}.nav-links a[href="#about"]{--tl:--s-about}.nav-links a[href="#skills"]{--tl:--s-skills}
-  .nav-links a[href="#projects"]{--tl:--s-projects}.nav-links a[href="#experience"]{--tl:--s-experience}.nav-links a[href="#contact"]{--tl:--s-contact}
+  .nav-links a[href="#projects"]{--tl:--s-projects}.nav-links a[href="#experience"]{--tl:--s-experience}.nav-links a[href="#training"]{--tl:--s-training}.nav-links a[href="#contact"]{--tl:--s-contact}
   .nav-links a{animation:nav-on linear both;animation-timeline:var(--tl);animation-range:cover 25% cover 75%}
   .nav-links a::after{animation:nav-dot linear both;animation-timeline:var(--tl);animation-range:cover 25% cover 75%}
 }
@@ -519,3 +522,25 @@ ul,ol{list-style:none}
 .cs-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
 .cs-duo img{width:100%;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.4)}
 @media(max-width:600px){.cs-duo{grid-template-columns:1fr}}
+
+/* ===== Training & certificates ===== */
+.cert{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start;margin-top:40px;padding:28px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(15,23,42,.06)}
+.cert-thumb{position:relative;display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px}
+.cert-thumb img{display:block;width:100%;height:auto;transition:transform .4s}
+.cert-thumb:hover img{transform:scale(1.03)}
+.cert-thumb span{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(15,23,42,.82);color:#fff;font-size:11px;font-weight:600}
+.cert-thumb:focus-visible,.cert-links a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.cert-meta{color:var(--blue);font-size:12px;font-weight:600}
+.cert-body h3{margin-top:6px;font-size:24px;letter-spacing:-.02em}
+.cert-sub{margin-top:4px;font-size:14px;font-weight:600;color:var(--ink)}
+.cert-org{margin-top:6px;font-size:12px;line-height:1.7;color:var(--ink-muted)}
+.cert-body h4{margin:16px 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
+.cert-body ul{list-style:disc;padding-left:18px;color:#475569;font-size:13px;line-height:1.65}
+.cert-body ul li{padding-bottom:3px}
+.cert-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cert-links a{padding:8px 16px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);font-size:12px;font-weight:600;transition:background .2s,color .2s}
+.cert-links a:first-child{background:var(--blue);color:#fff}
+.cert-links a:hover{background:#eff6ff;color:var(--blue)}
+.cert-no{margin-top:14px;font-size:11px;color:var(--ink-muted)}
+@media(max-width:860px){.cert{grid-template-columns:1fr;gap:24px;padding:20px}}
+@media(prefers-reduced-motion:reduce){.cert-thumb img{transition:none}}
